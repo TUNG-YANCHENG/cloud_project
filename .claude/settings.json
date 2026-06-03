@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Read(//c/c/Users/yanchangtung/OneDrive/桌面/**)",
+      "Bash(grep -E \"\\\\.\\(py|ps1|bat|md|txt\\)$\")"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat)",
+      "Bash(python /tmp/remove_autofill.py)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\yanchangtung\\\\OneDrive\\\\桌面\\\\cloud_project\\\\\" -File | Select-Object Name)",
+      "PowerShell(python --version 2>&1)",
+      "PowerShell(python3 --version 2>&1)",
+      "PowerShell(Get-Command python -ErrorAction SilentlyContinue)",
+      "PowerShell($env:PYTHONIOENCODING=\"utf-8\" ; cd \"C:\\\\Users\\\\yanchangtung\\\\OneDrive\\\\桌面\\\\cloud_project\" ; py -3.11 test_url.py \"https://www.threads.com/@amandos0311/post/DWGeEkYIBw6\")",
+      "PowerShell($env:PYTHONIOENCODING=\"utf-8\" ; cd \"C:\\\\Users\\\\yanchangtung\\\\OneDrive\\\\桌面\\\\cloud_project\" ; py -3.11 test_url.py \"https://www.instagram.com/reel/DXbHADVDWbe/?igsh=cnBlM3psd29vOHpi\")",
+      "PowerShell(cd \"C:\\\\Users\\\\yanchangtung\\\\OneDrive\\\\桌面\\\\cloud_project\" ; Remove-Item -Force @\\(\"threads_page_debug.html\", \"process_manual.py\", \"scraper_with_login.py\", \".env.example\", \"test_result.json\", \"login_scrape_result.json\", \"manual_result.json\"\\) -ErrorAction SilentlyContinue ; Write-Host \"✅ 清理完成\")",
+      "PowerShell($env:PYTHONIOENCODING=\"utf-8\" ; cd \"C:\\\\Users\\\\yanchangtung\\\\OneDrive\\\\桌面\\\\cloud_project\" ; py -3.11 phase2_test_lite.py 2>&1 | Tee-Object -Variable output ; $output | Select-Object -Last 100)"
+    ]
+  }
+}
